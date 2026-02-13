@@ -1,0 +1,15 @@
+Options -Indexes
+
+# Blok akses langsung ke file sensitif
+<FilesMatch "^(composer\.json|composer\.lock|\.env|config\.php|connection\.php|error_log|README\.md)$">
+    Require all denied
+</FilesMatch>
+
+# Blok eksekusi file PHP dari folder upload
+<Directory "uploads">
+    php_flag engine off
+</Directory>
+
+# Matikan server signature
+ServerSignature Off
+ServerTokens Prod

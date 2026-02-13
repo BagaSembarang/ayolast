@@ -1,0 +1,347 @@
+html {
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #007bff, #ffffff);
+ 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+ .select-container {
+            display: flex;
+            align-items: center;
+            margin-left: 50px;
+            margin-right: auto;
+        }
+
+        .buttontahunakademik {
+            padding: 10px 15px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 500px;
+            margin-left: 30px;
+        }
+
+        .buttonsemester {
+            padding: 10px 15px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 50px;
+            margin-left: 30px;
+        }
+
+        .inner-rectangle {
+            width: 1024px;
+            background: #F7F7F7;
+            margin: 50px auto;
+            margin-top: 0;
+        }
+
+        .top-rectangle {
+            width: 1024px;
+            height: 78px;
+            background: #D9D9D9;
+            border: 1px solid #000;
+            display: flex;
+        }
+
+        .bottom-rectangle {
+            width: 1024px;
+            height: 600px;
+            flex-shrink: 0;
+            border: 1px solid #000;
+            background: rgba(217, 217, 217, 0.00);
+            position: relative;
+        }
+
+        .rectangle-button {
+            width: 256px;
+            height: 78px;
+            flex-shrink: 0;
+            background: #D9D9D9;
+            border: none;
+            font-size: 20px;
+            padding: 0px 0px;
+        }
+
+        .rectangle-button:hover {
+            background-color: aliceblue;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+        
+        .rectangle-button-Perform {
+            width: 256px;
+            height: 78px;
+            flex-shrink: 0;
+            background: #D9D9D9;
+            border: 1px solid black;
+            border-right: 2px solid black;
+            font-size: 20px;
+            padding: 0px 0px;
+        }
+        .rectangle-button-Kegiatan {
+            width: 256px;
+            height: 78px;
+            flex-shrink: 0;
+            background: #D9D9D9;
+            border: 1px solid black;
+            border-right: 2px solid black;
+            font-size: 20px;
+            padding: 0px 0px;
+        }
+        /* */
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            padding: 10px 15px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        .button-selected {
+            background-color: #3498db;
+            color: #fff;
+        }
+
+        .category-section {
+            max-width: 1024px;
+            margin-bottom: 20px;
+            margin-left: 50px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .inputcontainer {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .inputcontainer label {
+            width: 256px;
+            /* Adjust the width as needed */
+            margin-right: 10px;
+            /* Add spacing between label and input */
+        }
+
+        .inputcontainer input,
+        .inputcontainer select {
+            flex: 1;
+            padding: 5px;
+            margin-bottom: 10px;
+            max-width: 75%;
+        }
+
+        .inputcontainer select {
+            margin-top: 5px;
+        }
+
+        .category-section .file-input-label {
+            display: block;
+            margin-top: 5px;
+        }
+
+        .category-section .file-input {
+            margin-top: 5px;
+            border: 1px solid black;
+        }
+
+        .update-delete-buttons {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 10px;
+            margin: 0 auto;
+            margin-right: 12px;
+        }
+
+        .update-button {
+            width: 100px;
+            height: 50px;
+            flex-shrink: 0;
+            border-radius: 30px;
+            padding: 10px 15px;
+            font-size: 15px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+            border: 2px;
+            color: black;
+            color: #FFF;
+            text-align: center;
+            font-family: Inter;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            letter-spacing: 0.513px;
+            margin-right: 10px;
+        }
+
+        .delete-button {
+            width: 100px;
+            height: 50px;
+            flex-shrink: 0;
+            border-radius: 30px;
+            padding: 10px 15px;
+            font-size: 15px;
+            cursor: pointer;
+            background-color: red;
+            color: white;
+            border: 2px;
+            color: black;
+            color: #FFF;
+            text-align: center;
+            font-family: Inter;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            letter-spacing: 0.513px;
+        }
+
+        /* */
+
+        .inputcontainer2 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+
+        }
+
+        .inputcontainer2 label {
+            width: 204.8px;
+            /* Adjust the width as needed */
+            margin-right: 10px;
+            /* Add spacing between label and input */
+        }
+
+        .inputcontainer3 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            margin-left: 40px;
+        }
+
+        .inputcontainer3 label {
+            width: 140px;
+            /* Adjust the width as needed */
+            margin-right: 10px;
+            /* Add spacing between label and input */
+        }
+
+        .outtcontainer {
+            display: flex;
+            align-items: center;
+            margin-right: 50px;
+            margin-bottom: 20px;
+        }
+
+        .buttonkelas {
+            width: 100px;
+            height: 37px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 70px;
+            margin-left: 175px;
+        }
+
+        .outtcontainer2 {
+            display: flex;
+            align-items: center;
+            margin-right: 50px;
+            margin-bottom: 20px;
+        }
+
+        .buttonsemester2 {
+            width: 100px;
+            height: 37px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-left: 152px;
+        }
+
+        .tempatimage {
+            margin-left: 140px;
+        }
+
+        .subjudulperform {
+            margin-left: 50px;
+        }
+
+        .dividerinputperform {
+            border-bottom: 1px solid black;
+        }
+
+        h1 {
+            font-size: 20px;
+        }
+
+        .button-back {
+            width: 100px;
+            height: 50px;
+            flex-shrink: 0;
+            border-radius: 30px;
+            padding: 10px 15px;
+            font-size: 15px;
+            cursor: pointer;
+            background-color: grey;
+            color: white;
+            border: 2px;
+            /* Menambahkan garis batas */
+            text-align: center;
+            font-family: Inter;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            letter-spacing: 0.513px;
+            margin-left: 30px;
+        }
+
+        .inputcontainer4 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .inputcontainer4 label {
+            width: 256px;
+            /* Adjust the width as needed */
+            margin-right: 10px;
+            /* Add spacing between label and input */
+        }
+
+        .inputcontainer4 input,
+        .inputcontainer4 select {
+            flex: 1;
+            padding: 5px;
+            margin-bottom: 10px;
+            max-width: 75%;
+        }
+
+        .inputcontainer4 select {
+            margin-top: 5px;
+        }
+
+        .button-back a {
+            color: white;
+            text-decoration: none;
+        }
+
+        #tombolbacknya {
+            width: 30px;
+            height: auto;
+            top: 0;
+            left: 0;
+            margin-top: 18px;
+            margin-left: 18px;
+        }

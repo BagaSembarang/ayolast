@@ -1,0 +1,16 @@
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: nama in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 122
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: nisn in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 123
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: tahunMasuk in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 124
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: kelas in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 125
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: foto in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 147
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 147
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Undefined index: foto in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 148
+[19-Apr-2024 14:14:22 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 148
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: nama in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 122
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: nisn in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 123
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: tahunMasuk in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 124
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: kelas in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 125
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: foto in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 147
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 147
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Undefined index: foto in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 148
+[19-Apr-2024 14:14:55 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/nusg7898/public_html/portofoliosiswa.nusaputera.id/TK/tambah.php on line 148
